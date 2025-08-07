@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Matricula | Academia Negoedd Fitness</title>
+    <link rel="stylesheet" href="../css/styles.css" />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <a href="../index.html" class="logo">Negoedd Fitness</a>
+    </header>
+    <section class="final_registration">
+      <h1>
+        Você está a passo de tornar a sua vida muito mais saudável...
+        cuide-se!!!
+      </h1>
+      <form action="#" method="post">
+        <input
+          id="data"
+          type="text"
+          id="name"
+          name="name"
+          required
+          minlength="5"
+          placeholder="Nome completo"
+        />
+        <input
+          id="data"
+          type="email"
+          id="email"
+          name="email"
+          required
+          placeholder="email@exemplo.com"
+        />
+        <input
+          id="data"
+          type="tel"
+          id="phone"
+          name="phone"
+          required
+          pattern="[0-9] {10,11}"
+          placeholder="Somente números"
+        />
+        <input
+          id="data"
+          type="password"
+          id="password"
+          required
+          minlength="6"
+          placeholder="Mínimo 6 caracteres"
+        />
+        <input
+          id="data"
+          type="password"
+          id="confirm"
+          required
+          minlength="6"
+          placeholder="Confirme sua senha"
+        />
+        <div class="sex-container">
+          <label class="sex" for="sex">Sexo:</label>
+          <select class="select" name="sex" id="sex" required>
+            <option value="">Selecione...</option>
+            <option value="male">Masculino</option>
+            <option value="female">Feminino</option>
+            <option value="other">Outro</option>
+            <option value="prefer_not_to_say">Prefiro não dizer</option>
+          </select>
+        </div>
+        <p class="choices">Preferências:</p>
+        <label
+          ><input
+            class="check"
+            type="checkbox"
+            name="preferences"
+            value="email"
+          />
+          Aceito assinar a newsletter</label
+        >
+        <label
+          ><input
+            class="check"
+            type="checkbox"
+            name="preferences"
+            value="ofer"
+          />
+          Aceito receber ofertas especiais</label
+        >
+
+        <p class="choices">É a sua primeira vez em uma academia?</p>
+        <label
+          ><input
+            class="check"
+            type="radio"
+            name="first_time"
+            value="sim"
+            required
+          />
+          Sim</label
+        >
+        <label
+          ><input
+            class="check"
+            type="radio"
+            name="first_time"
+            value="nao"
+            required
+          />
+          Não</label
+        >
+
+        <p class="choices">Podemos entar em contato via WhasApp:</p>
+        <label
+          ><input
+            class="check"
+            type="radio"
+            name="whaspp"
+            value="sim"
+            required
+          />
+          Sim</label
+        >
+        <label
+          ><input
+            class="check"
+            type="radio"
+            name="whasapp"
+            value="nao"
+            required
+          />
+          Não</label
+        >
+        <p>Em construção...</p>
+
+        <button class="pay-now" type="submit">Finalizar cadastro</button>
+      </form>
+    </section>
+
+    <script src="../js/script.js"></script>
+  </body>
+</html>
